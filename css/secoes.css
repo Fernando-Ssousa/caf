@@ -1,0 +1,430 @@
+/* PERFIL */
+
+.topo-contato {
+    margin-top: 30px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+    flex-direction: column;
+    font-size: 35px;
+    font-weight: bold;	
+}
+
+.topo {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	color: #007bff;
+	font-size: 40px;
+    padding: 10px;
+}
+
+.topo-contato .imagem {
+	margin-top: 20px;
+	width: 200px;
+	border-radius: 100px;
+    background-color: #ddd;
+}
+
+.topo-contato img {
+    width: 200px;
+}
+
+.corpo-contato {
+    margin-top: 20px;
+	display: flex;
+	justify-content: center;
+	font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.cadastro{	
+	background-color: #ddd;
+	width: 70%;
+	border-radius: 20px;
+	padding:20px;
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+}
+.cadastro input{
+	width: 300px;
+	height: 30px;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+	padding-left: 10px;
+	margin-bottom: 10px;
+	transition: border-color 0.3s;
+}
+.cadastro input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+.cadastro-int{
+	display: flex;
+	justify-content: space-around;
+}
+
+.form-1 {
+    padding: 10px;
+}
+
+.form-2 {
+    padding: 10px;
+}
+
+.botao {
+	margin-top: 20px;
+	text-align: center;
+}
+
+.botao input {
+	width: 170px;
+	height: 30px;
+	background-color: #28a745;
+	color: #fff;
+    margin: 5px;
+	font-size: 18px;
+	font-weight: bold;
+	cursor: pointer;		
+}
+
+/* PERFIL */
+
+/* RECOMENDADOS */
+
+.tab-content {
+	display: flex;
+	flex-wrap: wrap;
+	text-align: center;
+	justify-content: center;
+}
+
+.tab-content.active {
+	display: block;
+}
+
+.movie-card {
+	width: 300px;
+	height: 500px;
+	border: 1px solid #ddd;
+	padding: 15px;
+	margin: 10px;
+	border-radius: 5px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.movie-card:hover {
+	cursor: pointer;
+	background-color: #ddd;
+}
+
+.movie-card p {
+	text-align: center;
+	width: 230px;
+	height: 73px;
+	overflow: hidden;
+}
+
+.movie-card img {
+	max-width: 100%;
+	height: auto;
+	border-radius: 5px;
+}
+
+/* RECOMENDADOS */
+
+/* VER FILMES */
+
+#searchContainer {
+	margin-bottom: 20px;
+}
+
+#searchContainer input {
+	width: 600px;
+	height: 40px;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+	padding-left: 10px;
+	margin-bottom: 10px;
+	transition: border-color 0.3s;
+}
+
+#searchContainer button {
+	margin-left: 10px;
+	width: 100px;
+	height: 40px;
+	background-color: #28a745;
+	color: #fff;
+	font-size: 15px;
+	font-weight: bold;
+	border: 0;
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+#results {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.result-item {
+	padding: 10px;
+	border: 1px solid #ddd;
+	border-radius: 5px;
+	display: flex;
+	gap: 15px;
+	flex-direction: column;
+}
+
+.result-item:hover {
+	cursor: pointer;
+	background-color: #ddd;
+}
+
+.poster {
+	width: 120px;
+	height: 160px;
+	object-fit: cover;
+	border-radius: 5px;
+}
+
+.details {
+	display: flex;
+	gap: 15px;
+}
+
+.info {
+	flex: 1;
+}
+
+.title {
+	font-size: 25px;
+	color: #007bff;
+	font-weight: bold;
+	margin: 0;
+}
+
+.release-date, .overview {
+	font-size: 16px;
+}
+
+.buttons {
+	display: flex;
+	justify-content: space-around;
+	flex-direction: column;
+}
+
+.buttons button {
+	width: 100px;
+	height: 30px;
+	background-color: #28a745;
+	color: #fff;
+	font-size: 15px;
+	font-weight: bold;
+	border: 0;
+	border-radius: 5px;
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.buttons button:hover {
+	background-color: #165e27;
+	color: #ccc;
+}
+
+#navigation {
+	margin: 20px 0;
+}
+
+/* VER FILMES */
+
+/* COMENTARIOS E NOTAS */
+
+#commentsAndRatingsContainer {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+}
+
+.comment-item {
+	width: 300px;
+	border: 1px solid #ddd;
+	padding: 15px;
+	margin: 10px;
+	border-radius: 5px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.comment-item:hover {
+	cursor: pointer;
+	background-color: #ddd;
+}
+
+.comment-item img {
+    width: 100%;
+    height: auto;
+    max-width: 150px;
+    margin-bottom: 10px;
+}
+
+.comment-item h3 {
+    font-size: 1.2em;
+    margin: 10px 0;
+}
+
+.comment-item p {
+	text-align: center;
+	word-break: break-all;
+	width: 230px;
+}
+
+.comment-item .delete-btn {
+	width: 100px;
+	height: 30px;
+	background-color: #28a745;
+	padding: 10px;
+	color: #fff;
+	font-size: 15px;
+	font-weight: bold;
+	border: 0;
+	border-radius: 5px;
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.comment-item .delete-btn:hover {
+	background-color: #165e27;
+	color: #ccc;
+}
+
+/* COMENTARIOS E NOTAS */
+
+/* FAVORITOS */
+
+#favoritesContainer {
+   color: #007bff;
+   padding: 10px 20px;
+   font-size: 16px;
+   font-weight: bold;
+   display: flex;
+   justify-content: center;
+   flex-wrap: wrap;
+}
+
+.favorite-item {
+	width: 300px;
+	height: 400px;
+	border: 1px solid #ddd;
+	padding: 15px;
+	margin: 10px;
+	border-radius: 5px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.favorite-item:hover {
+	cursor: pointer;
+	background-color: #ddd;
+}
+
+.favorite-item img {
+    width: 100%;
+    height: auto;
+    max-width: 150px;
+    margin-bottom: 10px;
+}
+
+.favorite-item h3 {
+    font-size: 1.2em;
+    margin: 10px 0;
+}
+
+.favorite-item .delete-favorite-btn {
+	width: 100px;
+	height: 30px;
+	background-color: #28a745;
+	padding: 10px;
+	color: #fff;
+	font-size: 15px;
+	font-weight: bold;
+	border: 0;
+	border-radius: 5px;
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.favorite-item .delete-favorite-btn:hover {
+	background-color: #165e27;
+	color: #ccc;
+}
+
+/* FAVORITOS */
+
+/* MELHORIAS */
+
+.melhorias {
+	width: 500px;
+	margin: auto;
+	background: #fff;
+	padding: 20px;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+	border-radius: 8px;
+}
+
+.melhorias .container {
+	display: flex;
+	flex-direction: column;
+}
+
+.melhorias h1 {
+	text-align: center;
+	color: #333;
+}
+
+.melhorias label {
+	display: block;
+	margin-top: 10px;
+	font-weight: bold;
+	color: #555;
+}
+
+.melhorias input, textarea, button {
+	width: 100%;
+	margin-top: 5px;
+	padding: 10px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+}
+
+.melhorias textarea {
+	resize: vertical;
+	min-height: 100px;
+}
+
+.melhorias button {
+	background-color: #28a745;
+	color: white;
+	font-size: 16px;
+	border: none;
+	cursor: pointer;
+}
+
+.melhorias button:hover {
+	background-color: #165e27;
+}
+
+/* MELHORIAS */

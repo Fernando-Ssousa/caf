@@ -1,0 +1,86 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7fa;
+    color: #333;
+}
+
+header {
+    height: 150px;
+    background-color: #007bff;
+    color: white;
+    background-image: url(img/fita_fundo.png);
+    background-position: center;
+    background-size: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header div {
+    border: dashed 5px #fff;
+    text-align: center;
+    background-color: #007bff;
+    width: 700px;
+}
+
+header h1 {
+    color: #fff;
+    background-color: #007bff;
+    text-shadow: 5px 5px 5px #000;
+}
+
+.container {
+    display: flex;
+}
+
+.menu-lateral {
+    min-width: 200px;
+    width: 200px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-right: 1px solid #ddd;
+    min-height: 100vmin;
+}
+
+.menu-lateral h2 {
+    margin: 0 0 10px;
+}
+
+.menu-lateral ul {
+    margin-top: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+.menu-lateral li {
+    margin: 15px 0;
+}
+
+.menu-lateral a {
+    text-decoration: none;
+    color: #007bff;
+}
+
+.menu-lateral a:hover {
+    text-decoration: underline;
+}
+
+.menu-saida {
+    margin-top: 60px;
+}
+
+.conteudo-principal {
+    flex-grow: 1;
+    padding: 20px;
+}
+
+h1, h2 {
+    color: #007bff;
+}
+

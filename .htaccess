@@ -1,0 +1,4 @@
+# Impede que o .env seja baixado pelo navegador (http://localhost/caf/.env)
+<Files ".env">
+    Require all denied
+</Files>
