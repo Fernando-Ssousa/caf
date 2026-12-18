@@ -2,11 +2,9 @@
 
 **Última atualização:** 24 de novembro de 2024
 
-<!-- Se tiverem um GIF ou print do projeto, coloquem aqui:
 <div style="display: flex; justify-content: center; align-items: center;">
-    <img src="./css/img/demo.gif" alt="Demonstração do projeto CAF" width="800" />
+    <img src="./css/img/caf.gif" alt="Demonstração do projeto CAF" width="800" />
 </div>
--->
 
 ## 📌 Sobre o projeto
 
